@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.10)
+project(VectorFunctions)
+find_package(pybind11 REQUIRED)
+pybind11_add_module(functions_module functions.cpp)
+pybind11_add_module(vector_module Vector_class.cpp)
